@@ -1,98 +1,85 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="robots" content="noindex, nofollow">
-<title>Black Friday Oberstaff · Propuestas de correo</title>
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tu suscripción está confirmada</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --bg:#16171d; --card:#1f2027; --border:#2e3039;
-    --text:#ffffff; --muted:#a3a5b0; --pink:#fb3bb8; --pink-dark:#d62a9b;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{
-    font-family:"Segoe UI",Roboto,Arial,Helvetica,sans-serif;
-    background:var(--bg);color:var(--text);line-height:1.5;
-    min-height:100vh;
-    background-image:radial-gradient(ellipse at top right, rgba(251,59,184,.18), transparent 55%),
-                     radial-gradient(ellipse at bottom left, rgba(80,50,200,.18), transparent 55%);
-    background-attachment:fixed;
-  }
-  .wrap{max-width:1000px;margin:0 auto;padding:56px 24px 40px}
-  header{text-align:center;margin-bottom:48px}
-  .brand{font-size:34px;font-weight:800;letter-spacing:-1px}
-  .brand span{color:var(--pink)}
-  .tag{
-    display:inline-block;margin:14px 0 18px;padding:6px 14px;border-radius:999px;
-    background:rgba(251,59,184,.15);color:var(--pink);font-size:13px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;
-  }
-  h1{font-size:clamp(26px,4vw,40px);line-height:1.15;margin-bottom:12px}
-  header p{color:var(--muted);max-width:620px;margin:0 auto;font-size:16px}
+body{margin:0;padding:0;background:#EEEEF1}
+@media (max-width:620px){.wrap{width:100%!important}.px{padding-left:22px!important;padding-right:22px!important}.h1{font-size:26px!important}}
+</style></head>
+<body style="margin:0;padding:0;background:#EEEEF1;font-family:Poppins,Arial,Helvetica,sans-serif;">
+<!-- Preheader (texto de vista previa en la bandeja) -->
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#EEEEF1;font-size:1px;line-height:1px;">Mira en 90 segundos cómo seguimos desde hoy, paso a paso.&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#EEEEF1;"><tr><td align="center" style="padding:24px 12px;">
+<table role="presentation" class="wrap" width="600" cellpadding="0" cellspacing="0" style="width:600px;max-width:600px;background:#FFFFFF;border-radius:20px;overflow:hidden;">
 
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
-  .card{
-    background:var(--card);border:1px solid var(--border);border-radius:16px;
-    padding:26px;display:flex;flex-direction:column;
-    transition:transform .2s, border-color .2s, box-shadow .2s;
-  }
-  .card:hover{transform:translateY(-4px);border-color:var(--pink);box-shadow:0 12px 30px rgba(251,59,184,.15)}
-  .num{
-    width:40px;height:40px;border-radius:50%;background:var(--pink);color:#fff;
-    display:flex;align-items:center;justify-content:center;font-weight:800;margin-bottom:16px;
-  }
-  .card h2{font-size:20px;margin-bottom:8px}
-  .card p{color:var(--muted);font-size:14.5px;flex:1;margin-bottom:22px}
-  .btn{
-    display:inline-flex;align-items:center;justify-content:center;gap:8px;
-    background:var(--pink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;
-    padding:13px 22px;border-radius:999px;transition:background .2s;
-  }
-  .btn:hover{background:var(--pink-dark)}
-  .btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+<!-- Encabezado -->
+<tr><td class="px" style="background:#16171C;padding:30px 40px 26px;">
+  <div style="font-family:Poppins,Arial,sans-serif;font-weight:700;font-size:28px;letter-spacing:-0.5px;color:#FFFFFF;">Oberstaff<span style="color:#FF69C8;">.</span></div>
+  <div style="height:3px;width:34px;background:#FF69C8;margin:18px 0 18px;"></div>
+  <div class="h1" style="font-family:Poppins,Arial,sans-serif;font-weight:700;font-size:32px;line-height:1.15;color:#FFFFFF;">¡Bienvenido a Oberstaff!</div>
+  <div style="font-family:Poppins,Arial,sans-serif;font-weight:600;font-size:16px;line-height:1.4;color:#FF69C8;margin-top:10px;">Tu suscripción ya está confirmada.</div>
+</td></tr>
 
-  footer{text-align:center;color:var(--muted);font-size:13px;margin-top:56px}
-</style>
-</head>
-<body>
-<div class="wrap">
+<!-- Saludo -->
+<tr><td class="px" style="padding:34px 40px 8px;font-family:Poppins,Arial,sans-serif;font-size:16px;line-height:1.65;color:#16171C;">
+  <p style="margin:0 0 16px;">Hola, {{nombre}}:</p>
+  <p style="margin:0 0 16px;">Gracias por confiar en nosotros. Sabemos que dar este paso es una decisión importante, y queremos que desde hoy tengas claro qué viene y quién te acompaña.</p>
+  <p style="margin:0 0 6px;">Preparamos un video de 90 segundos con el camino completo. Dale play:</p>
+</td></tr>
 
-  <header>
-    <div class="brand">Oberstaff<span>.</span></div>
-    <div class="tag">Black Friday · Propuestas de correo</div>
-    <h1>Elige una propuesta para verla</h1>
-    <p>Cada tarjeta abre un correo en HTML con su banner, imagen y footer. Se abre en una pestaña nueva.</p>
-  </header>
+<!-- Video -->
+<tr><td class="px" style="padding:14px 40px 8px;">
+  <a href="{{video_url}}" target="_blank" style="text-decoration:none;">
+    <img src="poster_video.png" alt="Ver el video: así empieza tu proceso en Oberstaff" width="520" style="display:block;width:100%;max-width:520px;height:auto;border-radius:14px;border:0;">
+  </a>
+</td></tr>
+<tr><td class="px" align="center" style="padding:16px 40px 6px;">
+  <a href="{{video_url}}" target="_blank" style="display:inline-block;background:#FF69C8;color:#16171C;font-family:Poppins,Arial,sans-serif;font-weight:600;font-size:16px;text-decoration:none;padding:14px 32px;border-radius:40px;">Ver el video</a>
+</td></tr>
 
-  <main class="grid">
+<!-- Resumen en texto -->
+<tr><td class="px" style="padding:30px 40px 6px;font-family:Poppins,Arial,sans-serif;font-size:16px;line-height:1.65;color:#16171C;">
+  <p style="margin:0 0 4px;font-weight:600;font-size:18px;">Si prefieres leerlo, este es el camino:</p>
+</td></tr>
+<tr><td class="px" style="padding:6px 40px 4px;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="font-family:Poppins,Arial,sans-serif;font-size:15px;line-height:1.55;color:#16171C;">
+    <tr><td width="40" valign="top" style="padding:10px 0;"><div style="width:28px;height:28px;border-radius:14px;background:#FF69C8;color:#16171C;font-weight:700;font-size:14px;line-height:28px;text-align:center;">1</div></td>
+        <td style="padding:10px 0;border-bottom:1px solid #ECECF0;"><b>Definimos tu perfil.</b> Nuestro equipo de Reclutamiento te contacta para definir los requisitos técnicos y las habilidades blandas.</td></tr>
+    <tr><td width="40" valign="top" style="padding:10px 0;"><div style="width:28px;height:28px;border-radius:14px;background:#FF69C8;color:#16171C;font-weight:700;font-size:14px;line-height:28px;text-align:center;">2</div></td>
+        <td style="padding:10px 0;border-bottom:1px solid #ECECF0;"><b>Comienza la búsqueda.</b> En 15 a 30 días buscamos y seleccionamos entre 3 y 5 candidatos finalistas que encajen con tus necesidades.</td></tr>
+    <tr><td width="40" valign="top" style="padding:10px 0;"><div style="width:28px;height:28px;border-radius:14px;background:#FF69C8;color:#16171C;font-weight:700;font-size:14px;line-height:28px;text-align:center;">3</div></td>
+        <td style="padding:10px 0;border-bottom:1px solid #ECECF0;"><b>Talento evaluado.</b> Los finalistas superan pruebas psicométricas, exámenes teórico-prácticos y filtros adicionales.</td></tr>
+    <tr><td width="40" valign="top" style="padding:10px 0;"><div style="width:28px;height:28px;border-radius:14px;background:#FF69C8;color:#16171C;font-weight:700;font-size:14px;line-height:28px;text-align:center;">4</div></td>
+        <td style="padding:10px 0;border-bottom:1px solid #ECECF0;"><b>Conoces a los finalistas.</b> Coordinamos las entrevistas y te entregamos un resumen de cada candidato con los resultados de sus evaluaciones.</td></tr>
+    <tr><td width="40" valign="top" style="padding:10px 0;"><div style="width:28px;height:28px;border-radius:14px;background:#FF69C8;color:#16171C;font-weight:700;font-size:14px;line-height:28px;text-align:center;">5</div></td>
+        <td style="padding:10px 0;border-bottom:1px solid #ECECF0;"><b>Tú eliges, nosotros contratamos.</b> Eliges al profesional que mejor encaje y Oberstaff se encarga de contratarlo para que trabaje de forma exclusiva para tu empresa.</td></tr>
+    <tr><td width="40" valign="top" style="padding:10px 0;"><div style="width:28px;height:28px;border-radius:14px;background:#FF69C8;color:#16171C;font-weight:700;font-size:14px;line-height:28px;text-align:center;">6</div></td>
+        <td style="padding:10px 0;border-bottom:1px solid #ECECF0;"><b>Onboarding.</b> Customer Success coordina una reunión contigo y con el profesional para facilitar su integración.</td></tr>
+    <tr><td width="40" valign="top" style="padding:10px 0;"><div style="width:28px;height:28px;border-radius:14px;background:#FF69C8;color:#16171C;font-weight:700;font-size:14px;line-height:28px;text-align:center;">7</div></td>
+        <td style="padding:10px 0;"><b>Seguimiento.</b> Hacemos un acompañamiento continuo para evaluar tu experiencia y estar a tu lado durante todo el servicio.</td></tr>
+  </table>
+</td></tr>
 
-    <!-- PROPUESTA 1 · cambia el nombre, la descripción y el archivo si hace falta -->
-    <article class="card">
-      <div class="num">1</div>
-      <h2>Enfoque Urgencia</h2>
-      <p>Resalta la fecha límite: hasta el 27 de noviembre.</p>
-      <a class="btn" href="propuesta-de-landing-page.html" target="_blank" rel="noopener">Ver correo →</a>
-    </article>
+<!-- Lo que sigue ahora -->
+<tr><td class="px" style="padding:22px 40px 8px;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#16171C;border-radius:14px;"><tr><td style="padding:22px 26px;font-family:Poppins,Arial,sans-serif;">
+    <div style="font-size:12px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#FF69C8;">Lo que sigue ahora</div>
+    <div style="font-size:16px;line-height:1.6;color:#FFFFFF;margin-top:8px;">Nuestro equipo de Reclutamiento se pondrá en contacto contigo para la reunión de perfil. No necesitas hacer nada antes.</div>
+  </td></tr></table>
+</td></tr>
 
-    <!-- PROPUESTA 2 -->
-    <article class="card">
-      <div class="num">2</div>
-      <h2>Enfoque Ahorro Directo</h2>
-      <p>Resalta el ahorro: 300 € menos en el tercer mes.</p>
-      <a class="btn" href="propuesta-de-landing-page-2.html" target="_blank" rel="noopener">Ver correo →</a>
-    </article>
+<!-- Cierre -->
+<tr><td class="px" style="padding:22px 40px 36px;font-family:Poppins,Arial,sans-serif;font-size:16px;line-height:1.65;color:#16171C;">
+  <p style="margin:0 0 16px;">Si tienes alguna duda mientras tanto, responde este correo y te ayudamos.</p>
+  <p style="margin:0 0 16px;">Gracias por elegir Oberstaff. Estamos contigo.</p>
+  <p style="margin:0;">Un abrazo,<br><b>{{manager_cs}}</b> · Customer Success, Oberstaff</p>
+</td></tr>
 
-    <!-- PROPUESTA 3 -->
-    <article class="card">
-      <div class="num">3</div>
-      <h2>Enfoque Comercial Directo</h2>
-      <p>Resalta el precio: de 900 € a 600 € en el tercer mes.</p>
-      <a class="btn" href="propuesta-de-landing-page-3.html" target="_blank" rel="noopener">Ver correo →</a>
-    </article>
-
-  </main>
-
-  <footer>Documento de revisión interna · Oberstaff</footer>
-</div>
-</body>
-</html>
+<!-- Pie -->
+<tr><td class="px" align="center" style="background:#16171C;padding:22px 40px;font-family:Poppins,Arial,sans-serif;font-size:13px;line-height:1.6;color:#B9BAC2;">
+  <span style="color:#FFFFFF;font-weight:700;">Oberstaff<span style="color:#FF69C8;">.</span></span> · Tu crecimiento. Nuestro compromiso.<br>
+  <a href="https://www.oberstaff.com" style="color:#FF69C8;text-decoration:none;">www.oberstaff.com</a>
+</td></tr>
+</table>
+</td></tr></table>
+</body></html>
